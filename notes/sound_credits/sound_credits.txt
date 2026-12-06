@@ -1,0 +1,13 @@
+attack_beam, attack_grid, attack_summon, blaster, boss_downed, coin_pickup, enemy_downed, and player_downed
+are sound files from the source code of a Totally Spies! game that I "found" online. If I knew the name of 
+it I would provide it
+
+door_opened is a Star Wars blast door sound effect from a youtube video:
+https://www.youtube.com/watch?v=bOU9v-bsQUw
+
+vent is from Among Us, downloaded from a youtube video:
+https://www.youtube.com/watch?v=CMWSrnUcSIs
+
+theme is an original composition from myself created with MuseScore4, inspired by
+Here We Go (Capoeira Twins Golightly Mix) · Moonbaby · Miranda Cooper · Brian Higgins · Matt Gray 
+https://youtu.be/9yUa2xJ4UdI?si=BobSYTkDAar4-Etz

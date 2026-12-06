@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"sound_credits",
+  "name":"sound_credits",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

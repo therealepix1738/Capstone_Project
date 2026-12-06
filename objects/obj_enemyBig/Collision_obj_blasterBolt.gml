@@ -1,0 +1,4 @@
+if (other.image_index == 1 && sprite_index != spr_enemyBigDown) {
+	enemy_hp -= obj_game.damage;
+	instance_destroy(other);
+}
